@@ -3,23 +3,28 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Страница не найдена</title>
-    <meta name="description" content="Выберите одну из доступных языковых версий портфолио.">
+    <meta name="robots" content="noindex">
+    <title>Страница не найдена — NS Company</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Onest:wght@400..700&display=swap">
+    <link rel="stylesheet" href="./styles.css?v=c03b754f49">
   </head>
   <body>
-    <main class="not-found-layout">
-      <div class="page-shell">
-        <div class="not-found-card">
-          <div class="eyebrow">404</div>
-          <h1 class="section-title">Страница не найдена</h1>
-          <p class="not-found-copy">Выберите одну из доступных языковых версий портфолио.</p>
-          <div class="language-list">
-            <a class="button-secondary" href="./ru/">Русский</a><a class="button-secondary" href="./kz/">Қазақша</a><a class="button-secondary" href="./en/">English</a>
-          </div>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="./ru/"><span class="brand__dot" aria-hidden="true"></span>NS Company</a>
+      </div>
+    </header>
+    <main class="not-found">
+      <div class="container">
+        <div class="not-found__code">404</div>
+        <h1>Страница не найдена</h1>
+        <p>Такой страницы нет. Выберите язык портфолио, чтобы вернуться на главную.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="./ru/" lang="ru">Русский</a>
+          <a class="btn btn--ghost" href="./kz/" lang="kk">Қазақша</a>
+          <a class="btn btn--ghost" href="./en/" lang="en">English</a>
         </div>
       </div>
     </main>
